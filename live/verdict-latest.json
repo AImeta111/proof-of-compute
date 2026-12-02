@@ -24,16 +24,16 @@
     },
     {
       "provider": "github-actions:ubuntu-latest:cloud",
-      "signer": "ed25519:81138ed21d9817c641bd1f26e32bc0a0e62ee086d7e18d3d4f601bf05ed6b77c",
-      "receipt_hash": "sha256:c60bcbc59babbd371d33d4e50e3ba80af96279a27ad0dc6b9ceb345f1c35a386",
+      "signer": "ed25519:7501306409fd6187acf6b84169ea92bd97670a0c2b7093eed5d8927f354a20f2",
+      "receipt_hash": "sha256:b4d61bd0f181002862a4c7b4a4fe6f5fb73e685fd826caf79a717c0c3dc4d5f4",
       "env": "x86_64"
     }
   ],
   "independent_signers": true,
   "outputs_identical": true,
   "verdict": "CORROBORATED",
-  "arbitrated_at": "2026-12-01T02:28:39Z",
-  "arbiter_pubkey": "ed25519:e21794bce3958449d7a517b8c2d30457687d7873c87fc544c8a2618fb88a8bae",
-  "signature": "ed25519:efe7b46361eca37c1be32af9edb23799b1824085564526338ce6188fedde4ce60579b08a65a39b70272b59a93f76f101196eb346f8d638ecd7a2db93dfaeb104",
-  "receipt_hash": "sha256:f718d28961b1c0fd1a4def7d474ecb0ec528e5953c839fb6b99320aab190c19b"
+  "arbitrated_at": "2026-12-02T02:54:57Z",
+  "arbiter_pubkey": "ed25519:7115dba5292e2546c83794905774bf6ede6a6c6d3a8941df5ca2123952bf6f0f",
+  "signature": "ed25519:3f7ea1ff408b6c4feaf39d1ced7a40443095d9d5c43adb2963a6c87eee6cac7041f6892c13e393106d8ca1b49ffd47fb2c4a1bd60cf6adbcee24fef6abe88f02",
+  "receipt_hash": "sha256:048148c4bc829f9cb4578309d18c8132c9aff0ca72b80761a889cf9005de82ef"
 }
