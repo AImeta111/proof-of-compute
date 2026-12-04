@@ -1,6 +1,6 @@
 {
  "schema": "aimeta.poc.audit.v0",
- "audited_at": "2026-12-04T08:41:40Z",
+ "audited_at": "2026-12-04T17:28:12Z",
  "auditor": "github-actions:continuous-audit",
  "results": [
   {
