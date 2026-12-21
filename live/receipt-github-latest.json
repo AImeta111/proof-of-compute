@@ -16,27 +16,27 @@
     }
   },
   "env": {
-    "host": "ip-10-0-129-51",
+    "host": "runnervmee2he",
     "machine": "x86_64",
     "cpu_count": 4,
-    "os": "Linux 7.0.0-1021-aws",
+    "os": "Linux 7.0.0-1024-azure",
     "python": "3.12.16"
   },
   "run": {
-    "started_at": "2026-12-20T21:44:02+00:00",
-    "wall_seconds": 10.603,
+    "started_at": "2026-12-21T05:51:08+00:00",
+    "wall_seconds": 18.489,
     "exit_code": 0
   },
   "output": {
     "files": {
       "grid_results.json": "sha256:bb2f3cccfb7d469c601b457a9aece2dd715175e46b212eca51e2d7845a5c3e15"
     },
-    "stdout": "sha256:376b7468e8f9a4621fb5a4c1f0e2036b4f6e7d07c1e9c8bdfe0a0daf103b5042"
+    "stdout": "sha256:9a66bfdc7856afda592f8f1f92df1627dcc58b3834cf69ea9c3a7846354538c3"
   },
   "provider": "github-actions:ubuntu-latest:cloud",
-  "signer_pubkey": "ed25519:cd2aba217d228acc8c3ba52b3f77de76b239814ae00b852bebd659f8dfdc44cb",
-  "signature": "ed25519:90e1ade7b4980be07c5d550292c76b65f7a49fea865884fad0f33419091462d4d2b1d694e48e59748dea06186c84a1bb598d8fe58b09f0ee63af4a3e839cd20c",
-  "receipt_hash": "sha256:4711b75d473c2c3c561af0304b4d97c5782d28cf2260a0a095c1e5037c07a8fd",
+  "signer_pubkey": "ed25519:251ee3733e8bc10021bf24dd51d71f41732287fd60659b51b653989000de36ad",
+  "signature": "ed25519:72a5cf8462f3cbabff09da3435b5e1f403d88879970082cec0071cb23eddce3141ac33fe10b4ff403730817eb7cb9d0f91b0e10524c02dff971aa2c06d451605",
+  "receipt_hash": "sha256:dfcdf201ede074ad79d6640539af02ebd81fd4eaab3b2be4a736d16ef535a372",
   "anchor": {
     "chain": "bsc-testnet",
     "status": "pending"
