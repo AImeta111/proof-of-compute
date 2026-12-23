@@ -23,20 +23,20 @@
     "python": "3.12.16"
   },
   "run": {
-    "started_at": "2026-12-23T06:12:07+00:00",
-    "wall_seconds": 14.92,
+    "started_at": "2026-12-23T13:58:44+00:00",
+    "wall_seconds": 18.208,
     "exit_code": 0
   },
   "output": {
     "files": {
       "grid_results.json": "sha256:bb2f3cccfb7d469c601b457a9aece2dd715175e46b212eca51e2d7845a5c3e15"
     },
-    "stdout": "sha256:5d711861b2363b9334724abf1f04b91d6c746cb0b1b8fbb6efaf7545b60dbe17"
+    "stdout": "sha256:6a3f64b70d6ab0b0410246c6ac50371a32a78302f12505f8648e36b962cf395d"
   },
   "provider": "github-actions:ubuntu-latest:cloud",
-  "signer_pubkey": "ed25519:c8680a9d837a835835ddfc746dc11552c50ed596d9b1d5eaa99343f270034f23",
-  "signature": "ed25519:4257ff648094aad1dcccb2129b3c7aa07499e026cb3682bc64753712c7e068f6b211b328d4ed86ac7f4a70f879ab89426687cd4fb7c5ac8922d92ecf71cca008",
-  "receipt_hash": "sha256:5637c8b7c2c2eaa58970322dfd016048bd7eaba8d5b922cca791454477058724",
+  "signer_pubkey": "ed25519:dc8e1c8507465e9a9d5eebc9edd73b869b99473b97258183d0a506bcee1fe1cb",
+  "signature": "ed25519:d4d5f79b0b7614bb16c779e2dcbe2b254c7d6e97d5947f414bb0e1a5de838152308bb14cc435f43fe19a57ea186c613c6e4fb014c7b10ba8ea40d242afebcf0a",
+  "receipt_hash": "sha256:8c6b7eaeb628aa21261b1959706aaa98cc5336a2d3c5f56afb823320716a81c3",
   "anchor": {
     "chain": "bsc-testnet",
     "status": "pending"
